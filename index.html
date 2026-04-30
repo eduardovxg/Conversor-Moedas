@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Conversor De Moedas</title>
+</head>
+<body>
+    <div class="quadradoItens">
+        <h1 class="TituloPg">Conversor De Moeda</h1>
+        <div class="Cflex">
+            <h2>ENTRADA</h2>
+            <h2>RESULTADO</h2>
+            
+            <div class="input-wrapper">
+                <span id="prefixoR" class="prefixo"></span>
+                <input type="number" placeholder="Valor Em Reais" id="valorInput">
+            </div>
+            <div id="ValorConvertidoText">Valor Convertido:</div>
+
+            <div>
+            <label for="Moedas">Converter Para:</label>
+            <select name="Moedas" id="Moedas">
+                <option value="">Selecione Uma Moeda</option>
+                <option value="Dolar">Dolar(USD)</option>
+                <option value="Euro">Euro(EUR)</option>
+                <option value="Libras">Libras(GBP)</option>
+                <option value="Peso(Arg)">Peso(ARS)</option>
+            </select>
+            </div>
+            <div id="CotaçãoTempoReal">Cotação atual:</div>
+
+            <div class="containerBtns">
+                <button onclick="Converter()">Converter</button>
+                <button onclick="LimparCampos()">Limpar Dados</button>
+            </div>
+        
+            <div id="CotaçãoDataAtt">Data Atualização:</div>
+        </div>
+        
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

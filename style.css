@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-weight: bold;
+}
+input, select {
+    color: #1a1a1a;
+}
+body,html{
+    color: white;
+    height: 100vh;
+    width: 100vw;
+    background-color: #1a1a1a;
+}
+body{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-family: 'Courier New', monospace;
+}
+h1{
+    padding: 0;
+    font-size: 20px;
+    text-align: center;
+    border-bottom: 2px solid black;
+}
+.quadradoItens{
+    height: 350px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid white;
+    padding: 4px;
+    border-radius: 10px;
+}
+.Cflex{
+    display: grid;
+    grid-template-columns: 1fr 1fr;  /* 2 colunas */
+    gap: 10px 30px; 
+    flex: 1;
+}
+.containerBtns{
+    align-items: end;
+    flex: 1;
+}
+button {
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    padding: 15px;
+    width: 200px;
+    transition: 0.6s;
+    background-color: #1a1a1a;
+}
+button:hover {
+    background-color: rgb(2, 2, 182);
+}
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+option {
+    background-color: #1a1a1a;  /* fundo escuro */
+    color: white;                /* texto branco */
+}
+select {
+    background-color: #1a1a1a;
+    color: white;
+    border: 1px solid white;
+    padding: 5px;
+}
+.input-wrapper {
+    align-self: start; 
+    position: relative;    
+    display: flex;
+    align-items: center;
+}
+
+.prefixo {
+    position: absolute;
+    left: 10px;
+    top: 50%;                       
+    transform: translateY(-50%); 
+    color: #1a1a1a;
+    pointer-events: none;
+}
+
+#valorInput {
+    width: 100%;
+    color: #1a1a1a;
+    padding-left: 35px;
+}
